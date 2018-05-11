@@ -4,13 +4,14 @@
 
 **Components**
 
- *Arduino Uno <br/>
-![Arduino_Uno](https://github.com/noahasmith29/ECE387-IndividualFinal/blob/master/images/Arduino_Uno.jpg)
+## Arduino Uno <br/>
+![Arduino Uno](https://github.com/noahasmith29/ECE387_IndividualFinal/blob/master/images/Arduino_Uno.jpg)
 <br/>
- *Arduino Ethernet Shield
- *RGB LED, other LEDs
- *Two Buttons
- *Wires, Resistors, Ethernet cable, Arduino USB cable
+ ## Arduino Ethernet Shield<br/>
+![Arduino Ethernet](https://github.com/noahasmith29/ECE387_IndividualFinal/blob/master/images/Aruino_Ethernet_Shield.jpg)<br/>
+ ## RGB LED, other LEDs
+ ## Two Buttons
+ ## Wires, Resistors, Ethernet cable, Arduino USB cable
 
 
 **How it Works**
