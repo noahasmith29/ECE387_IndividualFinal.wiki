@@ -4,6 +4,13 @@
 
 **Components**
 
+ *Arduino Uno
+ *Arduino Ethernet Shield
+ *RGB LED, other LEDs
+ *Two Buttons
+ *Wires, Resistors, Ethernet cable, Arduino USB cable
+
+
 **How it Works**
 
 **How its Made**
