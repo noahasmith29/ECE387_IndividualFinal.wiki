@@ -5,7 +5,7 @@
 **Components**
 
  *Arduino Uno <br/>
-<img src = "https://github.com/noahasmith29/ECE387-IndividualFinal/blob/master/images/Arduino_Uno.jpg" width = "500" height = "400">
+![Arduino_Uno](https://github.com/noahasmith29/ECE387-IndividualFinal/blob/master/images/Arduino_Uno.jpg)
 <br/>
  *Arduino Ethernet Shield
  *RGB LED, other LEDs
